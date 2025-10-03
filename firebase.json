@@ -1,0 +1,29 @@
+{
+    "firestore": {
+        "rules": "firestore.rules",
+        "indexes": "firestore.indexes.json"
+    },
+    "flutter": {
+        "platforms": {
+            "android": {
+                "default": {
+                    "projectId": "donordeskapp",
+                    "appId": "1:276324880825:android:019c012f49268be755e668",
+                    "fileOutput": "android/app/google-services.json"
+                }
+            },
+            "dart": {
+                "lib/firebase_options.dart": {
+                    "projectId": "donordeskapp",
+                    "configurations": {
+                        "android": "1:276324880825:android:019c012f49268be755e668",
+                        "ios": "1:276324880825:ios:5a5bca047b9b5dbd55e668",
+                        "macos": "1:276324880825:ios:5a5bca047b9b5dbd55e668",
+                        "web": "1:276324880825:web:027382379edc117955e668",
+                        "windows": "1:276324880825:web:b77ce7d4b34d5c5555e668"
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,335 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // ===== CORE USER MANAGEMENT =====
+    
+    // Users collection - users can read and update their own profile
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    
+    // User preferences - users can manage their own settings
+    match /user_preferences/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    
+    // ===== LOCATION-BASED MATCHING SYSTEM =====
+    
+    // User locations collection - users can manage their own locations
+    match /user_locations/{locationId} {
+      // Users can only read/write their own locations
+      allow read, write: if request.auth != null && 
+        request.auth.uid == resource.data.userId;
+      
+      // Allow users to create new locations for themselves
+      allow create: if request.auth != null && 
+        request.auth.uid == request.resource.data.userId &&
+        // Validate location data
+        request.resource.data.latitude >= -90 &&
+        request.resource.data.latitude <= 90 &&
+        request.resource.data.longitude >= -180 &&
+        request.resource.data.longitude <= 180 &&
+        // Ensure required fields are present
+        request.resource.data.keys().hasAll(['userId', 'latitude', 'longitude', 'address', 'createdAt']);
+      
+      // Allow users to update their own locations
+      allow update: if request.auth != null && 
+        request.auth.uid == resource.data.userId &&
+        request.auth.uid == request.resource.data.userId &&
+        // Validate updated location data
+        request.resource.data.latitude >= -90 &&
+        request.resource.data.latitude <= 90 &&
+        request.resource.data.longitude >= -180 &&
+        request.resource.data.longitude <= 180;
+      
+      // Allow users to delete their own locations
+      allow delete: if request.auth != null && 
+        request.auth.uid == resource.data.userId;
+    }
+    
+    // Allow reading locations for matching purposes (but not personal data)
+    match /user_locations/{locationId} {
+      // Allow reading location data for matching purposes
+      // This allows the app to find nearby users without exposing personal info
+      allow read: if request.auth != null;
+    }
+    
+    // ===== DONATION SYSTEM =====
+    
+    // Requests collection - public read for donors, authenticated create/update for recipients
+    match /requests/{requestId} {
+      allow read: if true; // Allow public read so donors can see all requests
+      allow create: if request.auth != null && 
+        request.resource.data.userId == request.auth.uid &&
+        // Validate required fields
+        request.resource.data.keys().hasAll(['userId', 'title', 'description', 'category', 'urgency', 'createdAt']);
+      allow update: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow delete: if request.auth != null && resource.data.userId == request.auth.uid;
+    }
+    
+    // Donations collection - users can read their own donations and create new ones
+    match /donations/{donationId} {
+      allow read: if request.auth != null && (
+        resource.data.donorId == request.auth.uid || 
+        resource.data.recipientId == request.auth.uid
+      );
+      allow create: if request.auth != null && 
+        request.resource.data.donorId == request.auth.uid &&
+        // Validate required fields
+        request.resource.data.keys().hasAll(['donorId', 'requestId', 'status', 'createdAt']);
+      allow update: if request.auth != null && (
+        resource.data.donorId == request.auth.uid || 
+        resource.data.recipientId == request.auth.uid
+      );
+      // Allow system to update donation status for workflow
+      allow update: if request.auth != null && (
+        // Donor can update when status is awaitingDonorAcceptance
+        (resource.data.donorId == request.auth.uid && 
+         resource.data.status == 'awaiting_donor_acceptance') ||
+        // Recipient can update when status is awaitingRecipientApproval
+        (resource.data.recipientId == request.auth.uid && 
+         resource.data.status == 'awaiting_recipient_approval')
+      );
+    }
+    
+    // Smart matches collection - users can read their own matches and system can create/update
+    match /smart_matches/{matchId} {
+      allow read: if request.auth != null && (
+        resource.data.recipientId == request.auth.uid || 
+        resource.data.donorId == request.auth.uid
+      );
+      allow create: if request.auth != null; // System can create matches
+      allow update: if request.auth != null && (
+        resource.data.recipientId == request.auth.uid || 
+        resource.data.donorId == request.auth.uid
+      );
+      allow delete: if request.auth != null && (
+        resource.data.recipientId == request.auth.uid || 
+        resource.data.donorId == request.auth.uid
+      );
+    }
+    
+    // ===== VOLUNTEER SYSTEM =====
+    
+    // Volunteers collection - users can read their own applications and create new ones
+    match /volunteers/{volunteerId} {
+      allow read: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow create: if request.auth != null && 
+        request.resource.data.userId == request.auth.uid &&
+        // Validate required fields
+        request.resource.data.keys().hasAll(['userId', 'skills', 'availability', 'createdAt']);
+      allow update: if request.auth != null && resource.data.userId == request.auth.uid;
+    }
+    
+    // Volunteer requests collection - public read for volunteers, authenticated create/update for recipients
+    match /volunteer_requests/{requestId} {
+      allow read: if true; // Allow public read so volunteers can see all requests
+      allow create: if request.auth != null && 
+        request.resource.data.recipientId == request.auth.uid &&
+        // Validate required fields
+        request.resource.data.keys().hasAll(['recipientId', 'title', 'description', 'type', 'status', 'createdAt']);
+      allow update: if request.auth != null && resource.data.recipientId == request.auth.uid;
+      allow delete: if request.auth != null && resource.data.recipientId == request.auth.uid;
+    }
+    
+    // Volunteer applications collection - users can read their own applications and create new ones
+    match /volunteer_applications/{applicationId} {
+      allow read: if request.auth != null && (
+        resource.data.volunteerId == request.auth.uid || 
+        get(/databases/$(database)/documents/volunteer_requests/$(resource.data.volunteerRequestId)).data.recipientId == request.auth.uid
+      );
+      allow create: if request.auth != null && 
+        request.resource.data.volunteerId == request.auth.uid &&
+        // Validate required fields
+        request.resource.data.keys().hasAll(['volunteerId', 'volunteerRequestId', 'status', 'createdAt']);
+      allow update: if request.auth != null && (
+        resource.data.volunteerId == request.auth.uid ||
+        get(/databases/$(database)/documents/volunteer_requests/$(resource.data.volunteerRequestId)).data.recipientId == request.auth.uid
+      );
+      allow delete: if request.auth != null && resource.data.volunteerId == request.auth.uid;
+    }
+    
+    // ===== NOTIFICATION SYSTEM =====
+    
+    // Notifications collection - users can read their own notifications
+    match /notifications/{notificationId} {
+      allow read: if request.auth != null && 
+        resource.data.recipientId == request.auth.uid;
+      allow create: if request.auth != null; // System can create notifications
+      allow update: if request.auth != null && 
+        resource.data.recipientId == request.auth.uid;
+      allow delete: if request.auth != null && 
+        resource.data.recipientId == request.auth.uid;
+    }
+    
+    // ===== ADVERTISEMENT SYSTEM =====
+    
+    // Advertisements collection - public read for active ads, donors can create/manage their own
+    match /advertisements/{advertisementId} {
+      allow read: if true; // Allow public read for active advertisements
+      allow create: if request.auth != null && 
+        request.resource.data.donorId == request.auth.uid &&
+        // Validate required fields
+        request.resource.data.keys().hasAll(['donorId', 'title', 'description', 'status', 'createdAt']);
+      allow update, delete: if request.auth != null && 
+        resource.data.donorId == request.auth.uid;
+    }
+    
+    // ===== REAL-TIME SYSTEM =====
+    
+    // Real-time updates collection - for tracking real-time update sessions
+    match /real_time_sessions/{sessionId} {
+      allow read, write: if request.auth != null && 
+        resource.data.userId == request.auth.uid;
+    }
+    
+    // Request progress tracking - for real-time progress updates
+    match /request_progress/{requestId} {
+      allow read: if request.auth != null && (
+        resource.data.userId == request.auth.uid ||
+        resource.data.recipientId == request.auth.uid
+      );
+      allow write: if request.auth != null; // System can update progress
+    }
+    
+    // ===== MESSAGING SYSTEM =====
+    
+    // Messages collection - users can read/write messages they are part of
+    match /messages/{messageId} {
+      // Allow read if user is sender or recipient
+      allow read: if request.auth != null && (
+        resource.data.senderId == request.auth.uid || 
+        resource.data.recipientId == request.auth.uid
+      );
+      
+      // Allow create if user is the sender
+      allow create: if request.auth != null && 
+        request.resource.data.senderId == request.auth.uid &&
+        // Validate required fields
+        request.resource.data.keys().hasAll(['senderId', 'recipientId', 'content', 'createdAt']);
+      
+      // Allow update only for marking as read (limited fields)
+      allow update: if request.auth != null && (
+        resource.data.senderId == request.auth.uid || 
+        resource.data.recipientId == request.auth.uid
+      ) && (
+        // Only allow updating isRead field
+        request.resource.data.diff(resource.data).affectedKeys().hasOnly(['isRead']) ||
+        // Or if sender is updating their own message
+        (resource.data.senderId == request.auth.uid && 
+         request.resource.data.diff(resource.data).affectedKeys().hasOnly(['content', 'updatedAt']))
+      );
+      
+      // Allow delete only by sender
+      allow delete: if request.auth != null && 
+        resource.data.senderId == request.auth.uid;
+    }
+    
+    // Conversations collection - users can read/write conversations they are part of
+    match /conversations/{conversationId} {
+      // Allow read if user is a participant
+      allow read: if request.auth != null && 
+        request.auth.uid in resource.data.participants;
+      
+      // Allow create if user is a participant
+      allow create: if request.auth != null && 
+        request.auth.uid in request.resource.data.participants &&
+        // Validate required fields
+        request.resource.data.keys().hasAll(['participants', 'createdAt']);
+      
+      // Allow update if user is a participant (for updating last message, unread count, etc.)
+      allow update: if request.auth != null && 
+        request.auth.uid in resource.data.participants;
+      
+      // Allow delete if user is a participant
+      allow delete: if request.auth != null && 
+        request.auth.uid in resource.data.participants;
+    }
+    
+    // Message attachments collection (for future file sharing)
+    match /message_attachments/{attachmentId} {
+      // Allow read if user is sender or recipient of the related message
+      allow read: if request.auth != null && (
+        resource.data.senderId == request.auth.uid || 
+        resource.data.recipientId == request.auth.uid
+      );
+      
+      // Allow create if user is the sender
+      allow create: if request.auth != null && 
+        request.resource.data.senderId == request.auth.uid &&
+        // Validate required fields
+        request.resource.data.keys().hasAll(['senderId', 'messageId', 'fileName', 'fileUrl', 'createdAt']);
+      
+      // Allow delete only by sender
+      allow delete: if request.auth != null && 
+        resource.data.senderId == request.auth.uid;
+    }
+    
+    // Message reactions collection (for future emoji reactions)
+    match /message_reactions/{reactionId} {
+      // Allow read if user is part of the conversation
+      allow read: if request.auth != null && (
+        resource.data.userId == request.auth.uid ||
+        // Check if user is participant in the related conversation
+        request.auth.uid in get(/databases/$(database)/documents/messages/$(resource.data.messageId)).data.participants
+      );
+      
+      // Allow create if user is authenticated
+      allow create: if request.auth != null && 
+        request.resource.data.userId == request.auth.uid &&
+        // Validate required fields
+        request.resource.data.keys().hasAll(['userId', 'messageId', 'reaction', 'createdAt']);
+      
+      // Allow update/delete only by the user who created the reaction
+      allow update, delete: if request.auth != null && 
+        resource.data.userId == request.auth.uid;
+    }
+    
+    // ===== SYSTEM COLLECTIONS =====
+    
+    // System logs collection - only system can write, authenticated users can read
+    match /system_logs/{logId} {
+      allow read: if request.auth != null;
+      allow write: if false; // Only system can write logs
+    }
+    
+    // App configuration collection - public read, system write only
+    match /app_config/{configId} {
+      allow read: if true; // Public read for app configuration
+      allow write: if false; // Only system can update configuration
+    }
+    
+    // User analytics collection - users can read their own analytics
+    match /user_analytics/{userId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow write: if false; // Only system can write analytics
+    }
+    
+    // ===== SECURITY HELPER FUNCTIONS =====
+    
+    // Function to check if user is admin (if you implement admin roles)
+    function isAdmin() {
+      return request.auth != null && 
+        exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+    
+    // Function to check if user is verified
+    function isVerified() {
+      return request.auth != null && 
+        exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.isVerified == true;
+    }
+    
+    // Function to validate email format
+    function isValidEmail(email) {
+      return email.matches('^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$');
+    }
+    
+    // Function to validate phone format
+    function isValidPhone(phone) {
+      return phone.matches('^\\+?[1-9]\\d{1,14}$');
+    }
+  }
+}

@@ -1,0 +1,2949 @@
+{
+  "@@locale": "en",
+  "appTitle": "DonorDesk",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  
+  "welcomeBack": "Welcome Back",
+  "@welcomeBack": {
+    "description": "Welcome message on login screen"
+  },
+  
+  "signInToContinue": "Sign in to continue your journey",
+  "@signInToContinue": {
+    "description": "Subtitle on login screen"
+  },
+  
+  "email": "Email",
+  "@email": {
+    "description": "Email field label"
+  },
+  
+  "password": "Password",
+  "@password": {
+    "description": "Password field label"
+  },
+  
+  "logIn": "Log In",
+  "@logIn": {
+    "description": "Login button text"
+  },
+  
+  "dontHaveAccount": "Don't have an account?",
+  "@dontHaveAccount": {
+    "description": "Text before register link"
+  },
+  
+  "register": "Register",
+  "@register": {
+    "description": "Register link text"
+  },
+  
+  "chooseYourRole": "Choose Your Role",
+  "@chooseYourRole": {
+    "description": "Title on role selection screen"
+  },
+  
+  "selectHowYouWantToMakeDifference": "Select how you want to make a difference",
+  "@selectHowYouWantToMakeDifference": {
+    "description": "Subtitle on role selection screen"
+  },
+  
+  "donor": "Donor",
+  "@donor": {
+    "description": "Donor role title"
+  },
+  
+  "donorDescription": "I want to donate items or money to help others",
+  "@donorDescription": {
+    "description": "Donor role description"
+  },
+  
+  "donorFeatures": "Donate books, uniforms & ICT tools",
+  "@donorFeatures": {
+    "description": "Donor features list"
+  },
+  
+  "trackYourImpact": "Track your impact",
+  "@trackYourImpact": {
+    "description": "Track impact feature"
+  },
+  
+  "directConnectionWithRecipients": "Direct connection with recipients",
+  "@directConnectionWithRecipients": {
+    "description": "Direct connection feature"
+  },
+  
+  "recipient": "Recipient",
+  "@recipient": {
+    "description": "Recipient role title"
+  },
+  
+  "recipientDescription": "I need help and want to request donations",
+  "@recipientDescription": {
+    "description": "Recipient role description"
+  },
+  
+  "createVerifiedRequests": "Create verified requests",
+  "@createVerifiedRequests": {
+    "description": "Create requests feature"
+  },
+  
+  "connectWithGenerousDonors": "Connect with generous donors",
+  "@connectWithGenerousDonors": {
+    "description": "Connect with donors feature"
+  },
+  
+  "trackDonationProgress": "Track donation progress",
+  "@trackDonationProgress": {
+    "description": "Track progress feature"
+  },
+  
+  "continueAs": "Continue as {role}",
+  "@continueAs": {
+    "description": "Continue button text with role",
+    "placeholders": {
+      "role": {
+        "type": "String",
+        "example": "Donor"
+      }
+    }
+  },
+  
+  "changeRoleInfo": "You can change your role anytime from your profile settings",
+  "@changeRoleInfo": {
+    "description": "Information about changing role"
+  },
+  
+  "empoweringEducation": "Empowering Education,\nOne Donation at a Time",
+  "@empoweringEducation": {
+    "description": "App tagline on splash screen"
+  },
+  
+  "togetherWeBridge": "Together, we bridge the\neducation gap in Sri Lanka.",
+  "@togetherWeBridge": {
+    "description": "Mission message on splash screen"
+  },
+  
+  "myProfile": "My Profile",
+  "@myProfile": {
+    "description": "Profile screen title"
+  },
+  
+  "institutionProfile": "Institution Profile",
+  "@institutionProfile": {
+    "description": "Institution profile title"
+  },
+  
+  "memberSince": "Member since {date}",
+  "@memberSince": {
+    "description": "Member since text with date",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "January 2024"
+      }
+    }
+  },
+  
+  "contactInformation": "Contact Information",
+  "@contactInformation": {
+    "description": "Contact information section title"
+  },
+  
+  "phone": "Phone",
+  "@phone": {
+    "description": "Phone field label"
+  },
+  
+  "location": "Location",
+  "@location": {
+    "description": "Location field label"
+  },
+  
+  "studentCount": "Student Count",
+  "@studentCount": {
+    "description": "Student count field label"
+  },
+  
+  "notProvided": "Not provided",
+  "@notProvided": {
+    "description": "Text when information is not provided"
+  },
+  
+  "yourImpact": "Your Impact",
+  "@yourImpact": {
+    "description": "Impact section title"
+  },
+  
+  "donations": "Donations",
+  "@donations": {
+    "description": "Donations label"
+  },
+  
+  "schools": "Schools",
+  "@schools": {
+    "description": "Schools label"
+  },
+  
+  "volunteerHours": "Vol. Hours",
+  "@volunteerHours": {
+    "description": "Volunteer hours label"
+  },
+  
+  "requestStatistics": "Request Statistics",
+  "@requestStatistics": {
+    "description": "Request statistics title"
+  },
+  
+  "totalRequests": "Total Requests",
+  "@totalRequests": {
+    "description": "Total requests label"
+  },
+  
+  "fulfilled": "Fulfilled",
+  "@fulfilled": {
+    "description": "Fulfilled label"
+  },
+  
+  "accountSettings": "Account Settings",
+  "@accountSettings": {
+    "description": "Account settings title"
+  },
+  
+  "editProfile": "Edit Profile",
+  "@editProfile": {
+    "description": "Edit profile option"
+  },
+  
+  "updatePersonalInformation": "Update your personal information",
+  "@updatePersonalInformation": {
+    "description": "Edit profile description"
+  },
+  
+  "myDonations": "My Donations",
+  "@myDonations": {
+    "description": "My donations option"
+  },
+  
+  "viewDonationHistory": "View your donation history",
+  "@viewDonationHistory": {
+    "description": "My donations description"
+  },
+  
+  "filterByStatus": "Filter by Status",
+  "@filterByStatus": {
+    "description": "Filter donations by status"
+  },
+  
+  "volunteerApplications": "Volunteer Applications",
+  "@volunteerApplications": {
+    "description": "Volunteer applications option"
+  },
+  
+  "manageVolunteerActivities": "Manage your volunteer activities",
+  "@manageVolunteerActivities": {
+    "description": "Volunteer applications description"
+  },
+  
+  "notifications": "Notifications",
+  "@notifications": {
+    "description": "Notifications option"
+  },
+  
+  "configureNotificationPreferences": "Configure notification preferences",
+  "@configureNotificationPreferences": {
+    "description": "Notifications description"
+  },
+  
+  "privacyAndSecurity": "Privacy & Security",
+  "@privacyAndSecurity": {
+    "description": "Privacy and security option"
+  },
+  
+  "managePrivacySettings": "Manage your privacy settings",
+  "@managePrivacySettings": {
+    "description": "Privacy and security description"
+  },
+  
+  "editInstitutionProfile": "Edit Institution Profile",
+  "@editInstitutionProfile": {
+    "description": "Edit institution profile option"
+  },
+  
+  "updateInstitutionInformation": "Update your institution information",
+  "@updateInstitutionInformation": {
+    "description": "Edit institution profile description"
+  },
+  
+  "verificationDocuments": "Verification Documents",
+  "@verificationDocuments": {
+    "description": "Verification documents option"
+  },
+  
+  "manageVerificationDocuments": "Manage verification documents",
+  "@manageVerificationDocuments": {
+    "description": "Verification documents description"
+  },
+  
+  "institutionDetails": "Institution Details",
+  "@institutionDetails": {
+    "description": "Institution details title"
+  },
+  
+  "governmentSchool": "Government School",
+  "@governmentSchool": {
+    "description": "Government school label"
+  },
+  
+  "logOut": "Log Out",
+  "@logOut": {
+    "description": "Logout button text"
+  },
+  
+  "logout": "Logout",
+  "@logout": {
+    "description": "Logout dialog title"
+  },
+  
+  "logoutConfirmation": "Are you sure you want to logout?",
+  "@logoutConfirmation": {
+    "description": "Logout confirmation message"
+  },
+  
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button text"
+  },
+
+  "selectTheme": "Select Theme",
+  "@selectTheme": {
+    "description": "Title for theme selection dialog"
+  },
+
+  "lightMode": "Light Mode",
+  "@lightMode": {
+    "description": "Light theme option"
+  },
+
+  "darkMode": "Dark Mode",
+  "@darkMode": {
+    "description": "Dark theme option"
+  },
+
+  "systemTheme": "System Theme",
+  "@systemTheme": {
+    "description": "System theme option"
+  },
+
+  "lightModeDescription": "Always use light theme",
+  "@lightModeDescription": {
+    "description": "Description for light theme option"
+  },
+
+  "darkModeDescription": "Always use dark theme",
+  "@darkModeDescription": {
+    "description": "Description for dark theme option"
+  },
+
+  "systemThemeDescription": "Follow system setting",
+  "@systemThemeDescription": {
+    "description": "Description for system theme option"
+  },
+
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings screen title"
+  },
+
+  "appearance": "Appearance",
+  "@appearance": {
+    "description": "Appearance section title"
+  },
+
+  "theme": "Theme",
+  "@theme": {
+    "description": "Theme setting"
+  },
+
+  "quickActions": "Quick Actions",
+  "@quickActions": {
+    "description": "Quick actions section title"
+  },
+
+  "toggleTheme": "Toggle Theme",
+  "@toggleTheme": {
+    "description": "Toggle theme action"
+  },
+
+  "toggleThemeDescription": "Switch between light and dark mode",
+  "@toggleThemeDescription": {
+    "description": "Toggle theme description"
+  },
+
+  "toggleLanguage": "Toggle Language",
+  "@toggleLanguage": {
+    "description": "Toggle language action"
+  },
+
+  "toggleLanguageDescription": "Switch between English and Sinhala",
+  "@toggleLanguageDescription": {
+    "description": "Toggle language description"
+  },
+
+  "about": "About",
+  "@about": {
+    "description": "About section title"
+  },
+
+  "appVersion": "App Version",
+  "@appVersion": {
+    "description": "App version label"
+  },
+
+  "aboutApp": "About App",
+  "@aboutApp": {
+    "description": "About app action"
+  },
+
+  "aboutAppDescription": "Learn more about DonorDesk",
+  "@aboutAppDescription": {
+    "description": "About app description"
+  },
+  
+  "helloDonor": "Hello, Donor",
+  "@helloDonor": {
+    "description": "Greeting for donor"
+  },
+  
+  "helloDonorWithName": "Hello, {name}",
+  "@helloDonorWithName": {
+    "description": "Greeting for donor with name",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John"
+      }
+    }
+  },
+  
+  "makeADifferenceToday": "Make a difference today",
+  "@makeADifferenceToday": {
+    "description": "Donor home subtitle"
+  },
+  
+  "makeDifferenceToday": "Make a difference today",
+  "@makeDifferenceToday": {
+    "description": "Motivational message for donors"
+  },
+  
+  "searchForNeeds": "Search for needs...",
+  "@searchForNeeds": {
+    "description": "Search bar placeholder text"
+  },
+  
+  "donateNow": "Donate Now",
+  "@donateNow": {
+    "description": "Donate now button text"
+  },
+  
+  "createAd": "Create Ad",
+  "@createAd": {
+    "description": "Create advertisement button text"
+  },
+  
+  "trackDonations": "Track Donations",
+  "@trackDonations": {
+    "description": "Track donations button text"
+  },
+  
+  "volunteer": "Volunteer",
+  "@volunteer": {
+    "description": "Volunteer button text"
+  },
+  
+  "featuredNeeds": "Featured Needs",
+  "@featuredNeeds": {
+    "description": "Featured needs section title"
+  },
+  
+  "browseRequests": "Browse Requests",
+  "@browseRequests": {
+    "description": "Browse requests screen title"
+  },
+  
+  "requestsFound": "{count} requests found",
+  "@requestsFound": {
+    "description": "Number of requests found",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "noRequestsFound": "No requests found",
+  "@noRequestsFound": {
+    "description": "No requests found message"
+  },
+  
+  "noRequestsAvailable": "No requests available",
+  "@noRequestsAvailable": {
+    "description": "No requests available message"
+  },
+  
+  "all": "All",
+  "@all": {
+    "description": "All filter option"
+  },
+  
+  "highUrgency": "High Urgency",
+  "@highUrgency": {
+    "description": "High urgency filter option"
+  },
+  
+  "profileUpdatedSuccessfully": "Profile updated successfully!",
+  "@profileUpdatedSuccessfully": {
+    "description": "Profile update success message"
+  },
+  
+  "changePhoto": "Change Photo",
+  "@changePhoto": {
+    "description": "Change photo button text"
+  },
+  
+  "personalInformation": "Personal Information",
+  "@personalInformation": {
+    "description": "Personal information section title"
+  },
+  
+  "fullName": "Full Name",
+  "@fullName": {
+    "description": "Full name field label"
+  },
+  
+  "enterYourFullName": "Enter your full name",
+  "@enterYourFullName": {
+    "description": "Full name field hint"
+  },
+  
+  "pleaseEnterYourFullName": "Please enter your full name",
+  "@pleaseEnterYourFullName": {
+    "description": "Full name validation message"
+  },
+  
+  "enterYourEmail": "Enter your email",
+  "@enterYourEmail": {
+    "description": "Email field hint"
+  },
+  
+  "pleaseEnterYourEmail": "Please enter your email",
+  "@pleaseEnterYourEmail": {
+    "description": "Email validation message"
+  },
+  
+  "pleaseEnterValidEmail": "Please enter a valid email",
+  "@pleaseEnterValidEmail": {
+    "description": "Email format validation message"
+  },
+  
+  "phoneNumber": "Phone Number",
+  "@phoneNumber": {
+    "description": "Phone number field label"
+  },
+  
+  "enterYourPhoneNumber": "Enter your phone number",
+  "@enterYourPhoneNumber": {
+    "description": "Phone number field hint"
+  },
+  
+  "pleaseEnterYourPhoneNumber": "Please enter your phone number",
+  "@pleaseEnterYourPhoneNumber": {
+    "description": "Phone number validation message"
+  },
+  
+  "userType": "User Type",
+  "@userType": {
+    "description": "User type label"
+  },
+  
+  "saveChanges": "Save Changes",
+  "@saveChanges": {
+    "description": "Save changes button text"
+  },
+  
+  "filterByStatus": "Filter by Status",
+  "@filterByStatus": {
+    "description": "Filter by status label"
+  },
+  
+  "errorLoadingDonations": "Error loading donations",
+  "@errorLoadingDonations": {
+    "description": "Error loading donations message"
+  },
+  
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry button text"
+  },
+  
+  "noDonationsFound": "No donations found",
+  "@noDonationsFound": {
+    "description": "No donations found message"
+  },
+  
+  "to": "To",
+  "@to": {
+    "description": "To label"
+  },
+  
+  "type": "Type",
+  "@type": {
+    "description": "Type label"
+  },
+  
+  "quantity": "Quantity",
+  "@quantity": {
+    "description": "Quantity label"
+  },
+  
+  "amount": "Amount",
+  "@amount": {
+    "description": "Amount label"
+  },
+  
+  "items": "items",
+  "@items": {
+    "description": "Items label"
+  },
+  
+  "delivery": "Delivery",
+  "@delivery": {
+    "description": "Delivery label"
+  },
+  
+  "donatedOn": "Donated on",
+  "@donatedOn": {
+    "description": "Donated on label"
+  },
+  
+  "notes": "Notes",
+  "@notes": {
+    "description": "Notes label"
+  },
+  
+  "pending": "Pending",
+  "@pending": {
+    "description": "Pending status"
+  },
+  
+  "confirmed": "Confirmed",
+  "@confirmed": {
+    "description": "Confirmed status"
+  },
+  
+  "inTransit": "In Transit",
+  "@inTransit": {
+    "description": "In Transit status"
+  },
+  
+  "delivered": "Delivered",
+  "@delivered": {
+    "description": "Delivered status"
+  },
+  
+  "completed": "Completed",
+  "@completed": {
+    "description": "Completed status"
+  },
+  
+  "cancelled": "Cancelled",
+  "@cancelled": {
+    "description": "Cancelled status"
+  },
+  
+  "helloRecipient": "Hello, {name}",
+  "@helloRecipient": {
+    "description": "Greeting for recipient with name",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John"
+      }
+    }
+  },
+  
+  "createRequestsForResources": "Create requests for resources",
+  "@createRequestsForResources": {
+    "description": "Recipient home subtitle"
+  },
+  
+  "comingSoon": "Coming soon!",
+  "@comingSoon": {
+    "description": "Coming soon message"
+  },
+  
+  "editProfileComingSoon": "Edit profile coming soon!",
+  "@editProfileComingSoon": {
+    "description": "Edit profile coming soon message"
+  },
+  
+  "notificationSettingsComingSoon": "Notification settings coming soon!",
+  "@notificationSettingsComingSoon": {
+    "description": "Notification settings coming soon message"
+  },
+  
+  "verificationDocumentsComingSoon": "Verification documents coming soon!",
+  "@verificationDocumentsComingSoon": {
+    "description": "Verification documents coming soon message"
+  },
+  
+  "privacySettingsComingSoon": "Privacy settings coming soon!",
+  "@privacySettingsComingSoon": {
+    "description": "Privacy settings coming soon message"
+  },
+  
+  "pleaseLogInToViewProfile": "Please log in to view your profile",
+  "@pleaseLogInToViewProfile": {
+    "description": "Message when user is not logged in"
+  },
+  
+  "welcomeToDonorDesk": "Welcome to DonorDesk",
+  "@welcomeToDonorDesk": {
+    "description": "Welcome message on language selection screen"
+  },
+  
+  "chooseYourPreferredLanguage": "Choose your preferred language",
+  "@chooseYourPreferredLanguage": {
+    "description": "Language selection subtitle"
+  },
+  
+  "english": "English",
+  "@english": {
+    "description": "English language option"
+  },
+  
+  "sinhala": "සිංහල",
+  "@sinhala": {
+    "description": "Sinhala language option"
+  },
+  
+  "continueButton": "Continue",
+  "@continueButton": {
+    "description": "Continue button text"
+  },
+  
+  "youCanChangeLanguageLater": "You can change the language later in settings",
+  "@youCanChangeLanguageLater": {
+    "description": "Language change info text"
+  },
+  
+  "language": "Language",
+  "@language": {
+    "description": "Language settings option"
+  },
+  
+  "changeLanguage": "Change Language",
+  "@changeLanguage": {
+    "description": "Change language option"
+  },
+  
+  "selectLanguage": "Select Language",
+  "@selectLanguage": {
+    "description": "Language selection title"
+  },
+  
+  "createAdvertisement": "Create Advertisement",
+  "@createAdvertisement": {
+    "description": "Create advertisement button text"
+  },
+  
+  "advertisementTitle": "Advertisement Title",
+  "@advertisementTitle": {
+    "description": "Advertisement title field label"
+  },
+  
+  "advertisementDescription": "Advertisement Description",
+  "@advertisementDescription": {
+    "description": "Advertisement description field label"
+  },
+  
+  "advertisementType": "Advertisement Type",
+  "@advertisementType": {
+    "description": "Advertisement type field label"
+  },
+  
+  "expiryDate": "Expiry Date",
+  "@expiryDate": {
+    "description": "Expiry date field label"
+  },
+  
+  "selectExpiryDate": "Select expiry date",
+  "@selectExpiryDate": {
+    "description": "Select expiry date placeholder"
+  },
+  
+  "addAdvertisementImage": "Add Advertisement Image",
+  "@addAdvertisementImage": {
+    "description": "Add advertisement image text"
+  },
+  
+  "tapToSelectImage": "Tap to select image",
+  "@tapToSelectImage": {
+    "description": "Tap to select image text"
+  },
+  
+  "advertisementCreatedSuccessfully": "Advertisement created successfully!",
+  "@advertisementCreatedSuccessfully": {
+    "description": "Advertisement created success message"
+  },
+  
+  "noAdvertisementsAvailable": "No advertisements available",
+  "@noAdvertisementsAvailable": {
+    "description": "No advertisements available message"
+  },
+  
+  "errorLoadingAdvertisements": "Error loading advertisements",
+  "@errorLoadingAdvertisements": {
+    "description": "Error loading advertisements message"
+  },
+  
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry button text"
+  },
+
+  "newRequest": "New Request",
+  "@newRequest": {
+    "description": "New request button text"
+  },
+
+  "myRequests": "My Requests",
+  "@myRequests": {
+    "description": "My requests button text"
+  },
+
+  "volunteerServices": "Volunteer Services",
+  "@volunteerServices": {
+    "description": "Volunteer services section title"
+  },
+
+  "requestVolunteersForTeaching": "Request volunteers for teaching, mentoring, and workshops",
+  "@requestVolunteersForTeaching": {
+    "description": "Volunteer services description"
+  },
+
+  "createRequest": "Create Request",
+  "@createRequest": {
+    "description": "Create request button text"
+  },
+
+  "requestVolunteers": "Request Volunteers",
+  "@requestVolunteers": {
+    "description": "Request volunteers button text"
+  },
+
+  "manageRequests": "Manage Requests",
+  "@manageRequests": {
+    "description": "Manage requests button text"
+  },
+
+  "viewAll": "View All",
+  "@viewAll": {
+    "description": "View all button text"
+  },
+
+  "requestVolunteersToHelp": "Request volunteers to help with teaching, mentoring, and workshops.",
+  "@requestVolunteersToHelp": {
+    "description": "Volunteer request description"
+  },
+
+  "howItWorks": "How it works",
+  "@howItWorks": {
+    "description": "How it works section title"
+  },
+
+  "createRequestStep": "Create request",
+  "@createRequestStep": {
+    "description": "Step 1 description"
+  },
+
+  "reviewApplications": "Review applications",
+  "@reviewApplications": {
+    "description": "Step 2 description"
+  },
+
+  "selectVolunteers": "Select volunteers",
+  "@selectVolunteers": {
+    "description": "Step 3 description"
+  },
+
+  "quickActions": "Quick Actions",
+  "@quickActions": {
+    "description": "Quick actions section title"
+  },
+
+  "createVolunteerRequest": "Create Volunteer Request",
+  "@createVolunteerRequest": {
+    "description": "Create volunteer request button text"
+  },
+
+  "requestVolunteersForTeachingMentoring": "Request volunteers for teaching, mentoring, or workshops",
+  "@requestVolunteerForTeachingMentoring": {
+    "description": "Create volunteer request description"
+  },
+
+  "myVolunteerRequests": "My Volunteer Requests",
+  "@myVolunteerRequests": {
+    "description": "My volunteer requests button text"
+  },
+
+  "viewAndManageRequests": "View and manage your volunteer requests",
+  "@viewAndManageRequests": {
+    "description": "My volunteer requests description"
+  },
+
+  "typesOfVolunteers": "Types of Volunteers You Can Request",
+  "@typesOfVolunteers": {
+    "description": "Types of volunteers section title"
+  },
+
+  "teachingVolunteers": "Teaching Volunteers",
+  "@teachingVolunteers": {
+    "description": "Teaching volunteers title"
+  },
+
+  "requestVolunteersForTeachingSubjects": "Request volunteers to help with teaching subjects like Mathematics, Science, English, etc.",
+  "@requestVolunteersForTeachingSubjects": {
+    "description": "Teaching volunteers description"
+  },
+
+  "mentoringVolunteers": "Mentoring Volunteers",
+  "@mentoringVolunteers": {
+    "description": "Mentoring volunteers title"
+  },
+
+  "requestVolunteersForMentoring": "Request volunteers to provide one-on-one or group mentoring sessions for students.",
+  "@requestVolunteersForMentoring": {
+    "description": "Mentoring volunteers description"
+  },
+
+  "workshopVolunteers": "Workshop Volunteers",
+  "@workshopVolunteers": {
+    "description": "Workshop volunteers title"
+  },
+
+  "requestVolunteersForWorkshops": "Request volunteers to conduct workshops on specific topics or skills.",
+  "@requestVolunteersForWorkshops": {
+    "description": "Workshop volunteers description"
+  },
+
+  "benefitsOfRequestingVolunteers": "Benefits of Requesting Volunteers",
+  "@benefitsOfRequestingVolunteers": {
+    "description": "Benefits section title"
+  },
+
+  "expertKnowledge": "Expert Knowledge",
+  "@expertKnowledge": {
+    "description": "Expert knowledge benefit title"
+  },
+
+  "accessToSkilledVolunteers": "Access to skilled volunteers with relevant expertise",
+  "@accessToSkilledVolunteers": {
+    "description": "Expert knowledge benefit description"
+  },
+
+  "flexibleScheduling": "Flexible Scheduling",
+  "@flexibleScheduling": {
+    "description": "Flexible scheduling benefit title"
+  },
+
+  "workWithVolunteersForScheduling": "Work with volunteers to find suitable time slots",
+  "@workWithVolunteersForScheduling": {
+    "description": "Flexible scheduling benefit description"
+  },
+
+  "costEffective": "Cost Effective",
+  "@costEffective": {
+    "description": "Cost effective benefit title"
+  },
+
+  "getQualitySupportWithoutCosts": "Get quality support without additional costs",
+  "@getQualitySupportWithoutCosts": {
+    "description": "Cost effective benefit description"
+  },
+
+  "communityBuilding": "Community Building",
+  "@communityBuilding": {
+    "description": "Community building benefit title"
+  },
+
+  "connectWithLikeMindedIndividuals": "Connect with like-minded individuals in your community",
+  "@connectWithLikeMindedIndividuals": {
+    "description": "Community building benefit description"
+  },
+
+  "volunteerRequestTitle": "Volunteer Request Title",
+  "@volunteerRequestTitle": {
+    "description": "Volunteer request title field label"
+  },
+
+  "enterRequestTitle": "Enter a descriptive title for your request",
+  "@enterRequestTitle": {
+    "description": "Volunteer request title field hint"
+  },
+
+  "volunteerRequestDescription": "Description",
+  "@volunteerRequestDescription": {
+    "description": "Volunteer request description field label"
+  },
+
+  "describeYourRequest": "Describe what kind of volunteer help you need",
+  "@describeYourRequest": {
+    "description": "Volunteer request description field hint"
+  },
+
+  "volunteerRequestType": "Type of Volunteer Needed",
+  "@volunteerRequestType": {
+    "description": "Volunteer request type field label"
+  },
+
+  "selectVolunteerType": "Select the type of volunteer you need",
+  "@selectVolunteerType": {
+    "description": "Volunteer request type field hint"
+  },
+
+  "teaching": "Teaching",
+  "@teaching": {
+    "description": "Teaching volunteer type"
+  },
+
+  "mentoring": "Mentoring",
+  "@mentoring": {
+    "description": "Mentoring volunteer type"
+  },
+
+  "workshop": "Workshop",
+  "@workshop": {
+    "description": "Workshop volunteer type"
+  },
+
+  "urgencyLevel": "Urgency Level",
+  "@urgencyLevel": {
+    "description": "Urgency level field label"
+  },
+
+  "selectUrgencyLevel": "How urgent is this request?",
+  "@selectUrgencyLevel": {
+    "description": "Urgency level field hint"
+  },
+
+  "low": "Low",
+  "@low": {
+    "description": "Low urgency level"
+  },
+
+  "medium": "Medium",
+  "@medium": {
+    "description": "Medium urgency level"
+  },
+
+  "high": "High",
+  "@high": {
+    "description": "High urgency level"
+  },
+
+  "location": "Location",
+  "@location": {
+    "description": "Location field label"
+  },
+
+  "enterLocation": "Enter the location where volunteers will work",
+  "@enterLocation": {
+    "description": "Location field hint"
+  },
+
+  "district": "District",
+  "@district": {
+    "description": "District field label"
+  },
+
+  "selectDistrict": "Select your district",
+  "@selectDistrict": {
+    "description": "District field hint"
+  },
+
+  "preferredDates": "Preferred Dates",
+  "@preferredDates": {
+    "description": "Preferred dates field label"
+  },
+
+  "selectPreferredDates": "Select when you need volunteers",
+  "@selectPreferredDates": {
+    "description": "Preferred dates field hint"
+  },
+
+  "startDate": "Start Date",
+  "@startDate": {
+    "description": "Start date field label"
+  },
+
+  "endDate": "End Date",
+  "@endDate": {
+    "description": "End date field label"
+  },
+
+  "duration": "Duration (Hours)",
+  "@duration": {
+    "description": "Duration field label"
+  },
+
+  "enterDuration": "How many hours will volunteers work?",
+  "@enterDuration": {
+    "description": "Duration field hint"
+  },
+
+  "maxVolunteers": "Maximum Volunteers",
+  "@maxVolunteers": {
+    "description": "Maximum volunteers field label"
+  },
+
+  "enterMaxVolunteers": "How many volunteers do you need?",
+  "@enterMaxVolunteers": {
+    "description": "Maximum volunteers field hint"
+  },
+
+  "requiredSkills": "Required Skills",
+  "@requiredSkills": {
+    "description": "Required skills field label"
+  },
+
+  "enterRequiredSkills": "What skills should volunteers have? (comma separated)",
+  "@enterRequiredSkills": {
+    "description": "Required skills field hint"
+  },
+
+  "submitRequest": "Submit Request",
+  "@submitRequest": {
+    "description": "Submit request button text"
+  },
+
+  "requestSubmittedSuccessfully": "Volunteer request submitted successfully!",
+  "@requestSubmittedSuccessfully": {
+    "description": "Request submitted success message"
+  },
+
+  "errorSubmittingRequest": "Error submitting request. Please try again.",
+  "@errorSubmittingRequest": {
+    "description": "Request submission error message"
+  },
+
+  "volunteerRequests": "Volunteer Requests",
+  "@volunteerRequests": {
+    "description": "Volunteer requests screen title"
+  },
+
+  "noVolunteerRequests": "No volunteer requests found",
+  "@noVolunteerRequests": {
+    "description": "No volunteer requests message"
+  },
+
+  "errorLoadingRequests": "Error loading volunteer requests",
+  "@errorLoadingRequests": {
+    "description": "Error loading requests message"
+  },
+
+  "requestDetails": "Request Details",
+  "@requestDetails": {
+    "description": "Request details screen title"
+  },
+
+  "schedule": "Schedule",
+  "@schedule": {
+    "description": "Schedule section title"
+  },
+
+  "durationHours": "Duration",
+  "@durationHours": {
+    "description": "Duration section title"
+  },
+
+  "volunteersNeeded": "Volunteers Needed",
+  "@volunteersNeeded": {
+    "description": "Volunteers needed section title"
+  },
+
+  "posted": "Posted",
+  "@posted": {
+    "description": "Posted section title"
+  },
+
+  "additionalRequirements": "Additional Requirements",
+  "@additionalRequirements": {
+    "description": "Additional requirements section title"
+  },
+
+  "contactInformation": "Contact Information",
+  "@contactInformation": {
+    "description": "Contact information section title"
+  },
+
+  "organization": "Organization",
+  "@organization": {
+    "description": "Organization field label"
+  },
+
+  "applyToVolunteer": "Apply to Volunteer",
+  "@applyToVolunteer": {
+    "description": "Apply to volunteer button text"
+  },
+
+  "shareRequest": "Share Request",
+  "@shareRequest": {
+    "description": "Share request button text"
+  },
+
+  "sharingFunctionalityComingSoon": "Sharing functionality coming soon!",
+  "@sharingFunctionalityComingSoon": {
+    "description": "Sharing coming soon message"
+  },
+
+  "applyToVolunteerRequest": "Apply to Volunteer Request",
+  "@applyToVolunteerRequest": {
+    "description": "Apply to volunteer request screen title"
+  },
+
+  "requestSummary": "Request Summary",
+  "@requestSummary": {
+    "description": "Request summary section title"
+  },
+
+  "yourApplication": "Your Application",
+  "@yourApplication": {
+    "description": "Your application section title"
+  },
+
+  "volunteerName": "Your Name",
+  "@volunteerName": {
+    "description": "Volunteer name field label"
+  },
+
+  "enterYourName": "Enter your full name",
+  "@enterYourName": {
+    "description": "Volunteer name field hint"
+  },
+
+  "volunteerEmail": "Email Address",
+  "@volunteerEmail": {
+    "description": "Volunteer email field label"
+  },
+
+  "enterYourEmail": "Enter your email address",
+  "@enterYourEmail": {
+    "description": "Volunteer email field hint"
+  },
+
+  "volunteerPhone": "Phone Number",
+  "@volunteerPhone": {
+    "description": "Volunteer phone field label"
+  },
+
+  "enterYourPhone": "Enter your phone number",
+  "@enterYourPhone": {
+    "description": "Volunteer phone field hint"
+  },
+
+  "volunteerArea": "Your Area",
+  "@volunteerArea": {
+    "description": "Volunteer area field label"
+  },
+
+  "enterYourArea": "Enter your area or location",
+  "@enterYourArea": {
+    "description": "Volunteer area field hint"
+  },
+
+  "yourSkills": "Your Skills",
+  "@yourSkills": {
+    "description": "Your skills field label"
+  },
+
+  "enterYourSkills": "List your relevant skills (comma separated)",
+  "@enterYourSkills": {
+    "description": "Your skills field hint"
+  },
+
+  "motivation": "Motivation",
+  "@motivation": {
+    "description": "Motivation field label"
+  },
+
+  "whyDoYouWantToVolunteer": "Why do you want to volunteer for this request?",
+  "@whyDoYouWantToVolunteer": {
+    "description": "Motivation field hint"
+  },
+
+  "experience": "Experience",
+  "@experience": {
+    "description": "Experience field label"
+  },
+
+  "describeYourExperience": "Describe your relevant experience",
+  "@describeYourExperience": {
+    "description": "Experience field hint"
+  },
+
+  "submitApplication": "Submit Application",
+  "@submitApplication": {
+    "description": "Submit application button text"
+  },
+
+  "applicationSubmittedSuccessfully": "Application submitted successfully!",
+  "@applicationSubmittedSuccessfully": {
+    "description": "Application submitted success message"
+  },
+
+  "errorSubmittingApplication": "Error submitting application. Please try again.",
+  "@errorSubmittingApplication": {
+    "description": "Application submission error message"
+  },
+
+  "myVolunteerRequests": "My Volunteer Requests",
+  "@myVolunteerRequests": {
+    "description": "My volunteer requests screen title"
+  },
+
+  "noRequestsFound": "No requests found",
+  "@noRequestsFound": {
+    "description": "No requests found message"
+  },
+
+  "errorLoadingMyRequests": "Error loading your requests",
+  "@errorLoadingMyRequests": {
+    "description": "Error loading my requests message"
+  },
+
+  "volunteerRequestApplications": "Volunteer Request Applications",
+  "@volunteerRequestApplications": {
+    "description": "Volunteer request applications screen title"
+  },
+
+  "noApplicationsFound": "No applications found",
+  "@noApplicationsFound": {
+    "description": "No applications found message"
+  },
+
+  "errorLoadingApplications": "Error loading applications",
+  "@errorLoadingApplications": {
+    "description": "Error loading applications message"
+  },
+
+  "accept": "Accept",
+  "@accept": {
+    "description": "Accept button text"
+  },
+
+  "reject": "Reject",
+  "@reject": {
+    "description": "Reject button text"
+  },
+
+  "applicationAccepted": "Application accepted successfully!",
+  "@applicationAccepted": {
+    "description": "Application accepted success message"
+  },
+
+  "applicationRejected": "Application rejected",
+  "@applicationRejected": {
+    "description": "Application rejected message"
+  },
+
+  "errorUpdatingApplication": "Error updating application. Please try again.",
+  "@errorUpdatingApplication": {
+    "description": "Error updating application message"
+  },
+
+  "pending": "Pending",
+  "@pending": {
+    "description": "Pending status"
+  },
+
+  "accepted": "Accepted",
+  "@accepted": {
+    "description": "Accepted status"
+  },
+
+  "rejected": "Rejected",
+  "@rejected": {
+    "description": "Rejected status"
+  },
+
+  "open": "Open",
+  "@open": {
+    "description": "Open status"
+  },
+
+  "closed": "Closed",
+  "@closed": {
+    "description": "Closed status"
+  },
+
+  "cancelled": "Cancelled",
+  "@cancelled": {
+    "description": "Cancelled status"
+  },
+
+  "completed": "Completed",
+  "@completed": {
+    "description": "Completed status"
+  },
+
+  "home": "Home",
+  "@home": {
+    "description": "Home navigation label"
+  },
+
+  "create": "Create",
+  "@create": {
+    "description": "Create navigation label"
+  },
+
+  "requests": "Requests",
+  "@requests": {
+    "description": "Requests navigation label"
+  },
+
+  "volunteers": "Volunteers",
+  "@volunteers": {
+    "description": "Volunteers navigation label"
+  },
+
+  "profile": "Profile",
+  "@profile": {
+    "description": "Profile navigation label"
+  },
+
+  "donationOffers": "Donation Offers",
+  "@donationOffers": {
+    "description": "Donation offers section title"
+  },
+
+  "noDonationOffersYet": "No donation offers yet",
+  "@noDonationOffersYet": {
+    "description": "No donation offers message"
+  },
+
+  "requestStatus": "Request Status",
+  "@requestStatus": {
+    "description": "Request status section title"
+  },
+
+  "notifications": "Notifications",
+  "@notifications": {
+    "description": "Notifications section title"
+  },
+
+  "noNotifications": "No notifications",
+  "@noNotifications": {
+    "description": "No notifications message"
+  },
+
+  "impact": "Impact",
+  "@impact": {
+    "description": "Impact section title"
+  },
+
+  "totalDonations": "Total Donations",
+  "@totalDonations": {
+    "description": "Total donations label"
+  },
+
+  "totalSchools": "Total Schools",
+  "@totalSchools": {
+    "description": "Total schools label"
+  },
+
+  "totalVolunteerHours": "Total Volunteer Hours",
+  "@totalVolunteerHours": {
+    "description": "Total volunteer hours label"
+  },
+
+  "pleaseLogInToViewDashboard": "Please log in to view your dashboard",
+  "@pleaseLogInToViewDashboard": {
+    "description": "Please log in message"
+  },
+
+  "pleaseLogInToAccessRecipientDashboard": "Please log in to access recipient dashboard",
+  "@pleaseLogInToAccessRecipientDashboard": {
+    "description": "Please log in to access recipient dashboard message"
+  },
+
+  "firebaseTest": "Firebase Test",
+  "@firebaseTest": {
+    "description": "Firebase test screen title"
+  },
+
+  "runningTests": "Running Tests...",
+  "@runningTests": {
+    "description": "Running tests loading text"
+  },
+
+  "runFirebaseTests": "Run Firebase Tests",
+  "@runFirebaseTests": {
+    "description": "Run Firebase tests button text"
+  },
+
+  "instructions": "Instructions:",
+  "@instructions": {
+    "description": "Instructions section title"
+  },
+
+  "firebaseTestInstructions": "1. Make sure you have created the collections in Firebase Console\n2. Verify your security rules are updated\n3. Check that your Firebase project is properly configured\n4. If tests fail, check the console logs for detailed error messages",
+  "@firebaseTestInstructions": {
+    "description": "Firebase test instructions"
+  },
+
+  "firebaseConnection": "Firebase Connection",
+  "@firebaseConnection": {
+    "description": "Firebase connection test name"
+  },
+
+  "volunteerRequestsCollection": "Volunteer Requests Collection",
+  "@volunteerRequestsCollection": {
+    "description": "Volunteer requests collection test name"
+  },
+
+  "volunteerApplicationsCollection": "Volunteer Applications Collection",
+  "@volunteerApplicationsCollection": {
+    "description": "Volunteer applications collection test name"
+  },
+
+  "pleaseLogInToViewDashboard": "Please log in to view your dashboard",
+  "@pleaseLogInToViewDashboard": {
+    "description": "Please log in to view dashboard message"
+  },
+
+  "accept": "Accept",
+  "@accept": {
+    "description": "Accept button text"
+  },
+
+  "decline": "Decline",
+  "@decline": {
+    "description": "Decline button text"
+  },
+
+  "sharingFunctionalityComingSoon": "Sharing functionality coming soon!",
+  "@sharingFunctionalityComingSoon": {
+    "description": "Sharing coming soon message"
+  },
+
+  "volunteerRequestCreatedSuccessfully": "Volunteer request created successfully!",
+  "@volunteerRequestCreatedSuccessfully": {
+    "description": "Volunteer request created success message"
+  },
+
+  "pleaseLogInToCreateVolunteerRequest": "Please log in to create a volunteer request",
+  "@pleaseLogInToCreateVolunteerRequest": {
+    "description": "Please log in to create volunteer request message"
+  },
+
+  "imagePickerComingSoon": "Image picker coming soon!",
+  "@imagePickerComingSoon": {
+    "description": "Image picker coming soon message"
+  },
+
+  "addPhoto": "Add Photo",
+  "@addPhoto": {
+    "description": "Add photo button text"
+  },
+
+  "applicationSubmittedSuccessfully": "Application submitted successfully!",
+  "@applicationSubmittedSuccessfully": {
+    "description": "Application submitted success message"
+  },
+
+  "tryAgain": "Try Again",
+  "@tryAgain": {
+    "description": "Try again button text"
+  },
+
+  "acceptApplication": "Accept Application",
+  "@acceptApplication": {
+    "description": "Accept application dialog title"
+  },
+
+  "rejectApplication": "Reject Application",
+  "@rejectApplication": {
+    "description": "Reject application dialog title"
+  },
+
+  "createRequest": "Create Request",
+  "@createRequest": {
+    "description": "Create request button text"
+  },
+
+  "refresh": "Refresh",
+  "@refresh": {
+    "description": "Refresh button text"
+  },
+
+  "filterRequests": "Filter Requests",
+  "@filterRequests": {
+    "description": "Filter requests dialog title"
+  },
+
+  "allTypes": "All Types",
+  "@allTypes": {
+    "description": "All types filter option"
+  },
+
+  "clear": "Clear",
+  "@clear": {
+    "description": "Clear button text"
+  },
+
+  "apply": "Apply",
+  "@apply": {
+    "description": "Apply button text"
+  },
+
+  "advertisementCreatedSuccessfully": "Advertisement created successfully!",
+  "@advertisementCreatedSuccessfully": {
+    "description": "Advertisement created success message"
+  },
+
+  "errorCreatingAdvertisement": "Error creating advertisement: {error}",
+  "@errorCreatingAdvertisement": {
+    "description": "Error creating advertisement message",
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+
+  "close": "Close",
+  "@close": {
+    "description": "Close button text"
+  },
+
+  "pleaseEnterValidAmount": "Please enter a valid amount",
+  "@pleaseEnterValidAmount": {
+    "description": "Please enter valid amount message"
+  },
+
+  "pleaseLogInToMakeDonation": "Please log in to make a donation",
+  "@pleaseLogInToMakeDonation": {
+    "description": "Please log in to make donation message"
+  },
+
+  "pleaseSelectAvailabilityOption": "Please select at least one availability option",
+  "@pleaseSelectAvailabilityOption": {
+    "description": "Please select availability option message"
+  },
+
+  "pleaseLogInToSubmitApplication": "Please log in to submit a volunteer application",
+  "@pleaseLogInToSubmitApplication": {
+    "description": "Please log in to submit application message"
+  },
+
+  "languageChangedSuccessfully": "Language changed successfully!",
+  "@languageChangedSuccessfully": {
+    "description": "Language changed success message"
+  },
+
+  "pleaseLogInToViewRequests": "Please log in to view your requests",
+  "@pleaseLogInToViewRequests": {
+    "description": "Please log in to view requests message"
+  },
+
+  "markAsReceived": "Mark as Received",
+  "@markAsReceived": {
+    "description": "Mark as received button text"
+  },
+
+  "completeDonation": "Complete Donation",
+  "@completeDonation": {
+    "description": "Complete donation button text"
+  },
+
+  "donationAcceptedSuccessfully": "Donation accepted successfully!",
+  "@donationAcceptedSuccessfully": {
+    "description": "Donation accepted success message"
+  },
+
+  "donationRejected": "Donation rejected",
+  "@donationRejected": {
+    "description": "Donation rejected message"
+  },
+
+  "donationMarkedAsReceived": "Donation marked as received!",
+  "@donationMarkedAsReceived": {
+    "description": "Donation marked as received message"
+  },
+
+  "donationCompletedSuccessfully": "Donation completed successfully!",
+  "@donationCompletedSuccessfully": {
+    "description": "Donation completed success message"
+  },
+
+  "noDonationsFound": "No donations found",
+  "@noDonationsFound": {
+    "description": "No donations found message"
+  },
+
+  "requestNotFound": "Request not found",
+  "@requestNotFound": {
+    "description": "Request not found message"
+  },
+
+  "errorLoadingRequest": "Error loading request: {error}",
+  "@errorLoadingRequest": {
+    "description": "Error loading request message",
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+
+  "edit": "Edit",
+  "@edit": {
+    "description": "Edit button text"
+  },
+
+  "delete": "Delete",
+  "@delete": {
+    "description": "Delete button text"
+  },
+
+  "donateItems": "Donate Items",
+  "@donateItems": {
+    "description": "Donate items button text"
+  },
+
+  "donateMoney": "Donate Money",
+  "@donateMoney": {
+    "description": "Donate money button text"
+  },
+
+  "deleteRequest": "Delete Request",
+  "@deleteRequest": {
+    "description": "Delete request dialog title"
+  },
+
+  "monetaryDonationFeatureComingSoon": "Monetary donation feature coming soon!",
+  "@monetaryDonationFeatureComingSoon": {
+    "description": "Monetary donation coming soon message"
+  },
+
+  "donationCreatedSuccessfully": "Donation created successfully!",
+  "@donationCreatedSuccessfully": {
+    "description": "Donation created success message"
+  },
+
+  "anonymousDonor": "Anonymous Donor",
+  "@anonymousDonor": {
+    "description": "Anonymous donor label"
+  },
+
+  "quantity": "Qty: {qty}",
+  "@quantity": {
+    "description": "Quantity label",
+    "placeholders": {
+      "qty": {
+        "type": "String",
+        "example": "5"
+      }
+    }
+  },
+
+  "testsCompleted": "Tests completed!",
+  "@testsCompleted": {
+    "description": "Tests completed message"
+  },
+
+  "errorRunningTests": "Error running tests: {error}",
+  "@errorRunningTests": {
+    "description": "Error running tests message",
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+
+  "requestVolunteers": "Request Volunteers",
+  "@requestVolunteers": {
+    "description": "Request volunteers title"
+  },
+
+  "requestVolunteersDescription": "Request volunteers for teaching, mentoring, or workshops.",
+  "@requestVolunteersDescription": {
+    "description": "Request volunteers description"
+  },
+
+  "requestType": "Request Type",
+  "@requestType": {
+    "description": "Request type label"
+  },
+
+  "basicInformation": "Basic Information",
+  "@basicInformation": {
+    "description": "Basic information label"
+  },
+
+  "title": "Title",
+  "@title": {
+    "description": "Title field label"
+  },
+
+  "description": "Description",
+  "@description": {
+    "description": "Description field label"
+  },
+
+  "location": "Location",
+  "@location": {
+    "description": "Location field label"
+  },
+
+  "district": "District",
+  "@district": {
+    "description": "District field label"
+  },
+
+  "duration": "Duration",
+  "@duration": {
+    "description": "Duration field label"
+  },
+
+  "maxVolunteers": "Max Volunteers",
+  "@maxVolunteers": {
+    "description": "Max volunteers field label"
+  },
+
+  "additionalRequirements": "Additional Requirements",
+  "@additionalRequirements": {
+    "description": "Additional requirements field label"
+  },
+
+  "requiredSkills": "Required Skills",
+  "@requiredSkills": {
+    "description": "Required skills field label"
+  },
+
+  "urgency": "Urgency",
+  "@urgency": {
+    "description": "Urgency field label"
+  },
+
+  "preferredStartDate": "Preferred Start Date",
+  "@preferredStartDate": {
+    "description": "Preferred start date field label"
+  },
+
+  "preferredEndDate": "Preferred End Date",
+  "@preferredEndDate": {
+    "description": "Preferred end date field label"
+  },
+
+  "uploadPhotosDescription": "Upload photos to help volunteers understand your request better.",
+  "@uploadPhotosDescription": {
+    "description": "Upload photos description"
+  },
+
+  "submitRequest": "Submit Request",
+  "@submitRequest": {
+    "description": "Submit request button text"
+  },
+
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button text"
+  },
+
+  "reject": "Reject",
+  "@reject": {
+    "description": "Reject button text"
+  },
+
+  "requestTitle": "Request Title",
+  "@requestTitle": {
+    "description": "Request title field label"
+  },
+
+  "requestTitleHint": "e.g., Mathematics Teaching Support",
+  "@requestTitleHint": {
+    "description": "Request title hint text"
+  },
+
+  "descriptionHint": "Describe what volunteers will do...",
+  "@descriptionHint": {
+    "description": "Description hint text"
+  },
+
+  "pleaseEnterRequestTitle": "Please enter a request title",
+  "@pleaseEnterRequestTitle": {
+    "description": "Request title validation message"
+  },
+
+  "pleaseEnterDescription": "Please enter a description",
+  "@pleaseEnterDescription": {
+    "description": "Description validation message"
+  },
+
+  "low": "Low",
+  "@low": {
+    "description": "Low urgency level"
+  },
+
+  "medium": "Medium",
+  "@medium": {
+    "description": "Medium urgency level"
+  },
+
+  "high": "High",
+  "@high": {
+    "description": "High urgency level"
+  },
+
+  "teaching": "Teaching",
+  "@teaching": {
+    "description": "Teaching volunteer type"
+  },
+
+  "mentoring": "Mentoring",
+  "@mentoring": {
+    "description": "Mentoring volunteer type"
+  },
+
+  "workshop": "Workshop",
+  "@workshop": {
+    "description": "Workshop volunteer type"
+  },
+
+  "hello": "Hello, {name}",
+  "@hello": {
+    "description": "Hello greeting with name",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John"
+      }
+    }
+  },
+
+  "institutionProfile": "Institution Profile",
+  "@institutionProfile": {
+    "description": "Institution profile title"
+  },
+
+  "editProfileComingSoon": "Edit profile coming soon!",
+  "@editProfileComingSoon": {
+    "description": "Edit profile coming soon message"
+  },
+
+  "governmentSchool": "Government School",
+  "@governmentSchool": {
+    "description": "Government school label"
+  },
+
+  "memberSince": "Member since {date}",
+  "@memberSince": {
+    "description": "Member since date",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "January 2024"
+      }
+    }
+  },
+
+  "institutionDetails": "Institution Details",
+  "@institutionDetails": {
+    "description": "Institution details title"
+  },
+
+  "phone": "Phone",
+  "@phone": {
+    "description": "Phone field label"
+  },
+
+  "notProvided": "Not provided",
+  "@notProvided": {
+    "description": "Not provided text"
+  },
+
+  "volunteerOpportunities": "Volunteer Opportunities",
+  "@volunteerOpportunities": {
+    "description": "Volunteer opportunities title"
+  },
+
+  "shareTimeAndSkills": "Share your time and skills to make a difference in children's education.",
+  "@shareTimeAndSkills": {
+    "description": "Volunteer opportunities description"
+  },
+
+  "howItWorks": "How it works",
+  "@howItWorks": {
+    "description": "How it works section title"
+  },
+
+  "browseOpportunities": "Browse opportunities",
+  "@browseOpportunities": {
+    "description": "Browse opportunities step"
+  },
+
+  "applyToVolunteer": "Apply to volunteer",
+  "@applyToVolunteer": {
+    "description": "Apply to volunteer step"
+  },
+
+  "makeAnImpact": "Make an impact",
+  "@makeAnImpact": {
+    "description": "Make an impact step"
+  },
+
+  "availableOpportunities": "Available Opportunities",
+  "@availableOpportunities": {
+    "description": "Available opportunities section title"
+  },
+
+  "viewAll": "View All",
+  "@viewAll": {
+    "description": "View all button text"
+  },
+
+  "browseVolunteerRequests": "Browse Volunteer Requests",
+  "@browseVolunteerRequests": {
+    "description": "Browse volunteer requests card title"
+  },
+
+  "viewAllAvailableOpportunities": "View all available volunteer opportunities",
+  "@viewAllAvailableOpportunities": {
+    "description": "Browse volunteer requests description"
+  },
+
+  "registerAsVolunteer": "Register as Volunteer",
+  "@registerAsVolunteer": {
+    "description": "Register as volunteer card title"
+  },
+
+  "registerSkillsAndAvailability": "Register your skills and availability",
+  "@registerSkillsAndAvailability": {
+    "description": "Register as volunteer description"
+  },
+
+  "becomeRegularVolunteer": "Become a Regular Volunteer",
+  "@becomeRegularVolunteer": {
+    "description": "Become regular volunteer section title"
+  },
+
+  "registerSkillsDescription": "Register your skills and availability to be notified about matching opportunities.",
+  "@registerSkillsDescription": {
+    "description": "Register skills description"
+  },
+
+  "myDonations": "My Donations",
+  "@myDonations": {
+    "description": "My donations title"
+  },
+
+  "viewDonationHistory": "View your donation history and track your impact",
+  "@viewDonationHistory": {
+    "description": "View donation history description"
+  },
+
+  "noDonationsYet": "No donations yet",
+  "@noDonationsYet": {
+    "description": "No donations yet message"
+  },
+
+  "startMakingDonations": "Start making donations to help children in need",
+  "@startMakingDonations": {
+    "description": "Start making donations message"
+  },
+
+  "makeDonation": "Make Donation",
+  "@makeDonation": {
+    "description": "Make donation button text"
+  },
+
+  "donorProfile": "Donor Profile",
+  "@donorProfile": {
+    "description": "Donor profile title"
+  },
+
+  "editProfile": "Edit Profile",
+  "@editProfile": {
+    "description": "Edit profile button text"
+  },
+
+  "donor": "Donor",
+  "@donor": {
+    "description": "Donor role label"
+  },
+
+  "contactInformation": "Contact Information",
+  "@contactInformation": {
+    "description": "Contact information section title"
+  },
+
+  "yourImpact": "Your Impact",
+  "@yourImpact": {
+    "description": "Your impact section title"
+  },
+
+  "totalDonations": "Total Donations",
+  "@totalDonations": {
+    "description": "Total donations label"
+  },
+
+  "schoolsHelped": "Schools Helped",
+  "@schoolsHelped": {
+    "description": "Schools helped label"
+  },
+
+  "volunteerHours": "Volunteer Hours",
+  "@volunteerHours": {
+    "description": "Volunteer hours label"
+  },
+
+  "accountSettings": "Account Settings",
+  "@accountSettings": {
+    "description": "Account settings section title"
+  },
+
+  "manageVolunteerActivities": "Manage your volunteer activities and applications",
+  "@manageVolunteerActivities": {
+    "description": "Manage volunteer activities description"
+  },
+
+  "volunteerApplications": "Volunteer Applications",
+  "@volunteerApplications": {
+    "description": "Volunteer applications label"
+  },
+
+  "notifications": "Notifications",
+  "@notifications": {
+    "description": "Notifications label"
+  },
+
+  "manageNotifications": "Manage your notification preferences",
+  "@manageNotifications": {
+    "description": "Manage notifications description"
+  },
+
+  "logout": "Logout",
+  "@logout": {
+    "description": "Logout button text"
+  },
+
+  "areYouSureLogout": "Are you sure you want to logout?",
+  "@areYouSureLogout": {
+    "description": "Logout confirmation message"
+  },
+
+  "yes": "Yes",
+  "@yes": {
+    "description": "Yes button text"
+  },
+
+  "no": "No",
+  "@no": {
+    "description": "No button text"
+  },
+
+  "updatePersonalInformation": "Update your personal information",
+  "@updatePersonalInformation": {
+    "description": "Update personal information description"
+  },
+
+  "configureNotificationPreferences": "Configure your notification preferences",
+  "@configureNotificationPreferences": {
+    "description": "Configure notification preferences description"
+  },
+
+  "privacyAndSecurity": "Privacy & Security",
+  "@privacyAndSecurity": {
+    "description": "Privacy and security section title"
+  },
+
+  "managePrivacySettings": "Manage your privacy and security settings",
+  "@managePrivacySettings": {
+    "description": "Manage privacy settings description"
+  },
+
+  "logoutConfirmation": "Are you sure you want to logout?",
+  "@logoutConfirmation": {
+    "description": "Logout confirmation message"
+  },
+
+  "smartMatchingSuggestions": "Smart Matching Suggestions",
+  "@smartMatchingSuggestions": {
+    "description": "Title for smart matching suggestions screen"
+  },
+  
+  "donationMatches": "Donation Matches",
+  "@donationMatches": {
+    "description": "Title for donation matches screen"
+  },
+  
+  "noMatchingDonations": "No Matching Donations Found",
+  "@noMatchingDonations": {
+    "description": "Message when no matching donations are found"
+  },
+  
+  "noMatchingDonationsDescription": "We couldn't find any donations that match your current requests. Try creating more specific requests or check back later.",
+  "@noMatchingDonationsDescription": {
+    "description": "Description when no matching donations are found"
+  },
+  
+  "noMatchingRequests": "No Matching Requests Found",
+  "@noMatchingRequests": {
+    "description": "Message when no matching requests are found"
+  },
+  
+  "noMatchingRequestsDescription": "We couldn't find any requests that match your current donations. Try creating more diverse donations or check back later.",
+  "@noMatchingRequestsDescription": {
+    "description": "Description when no matching requests are found"
+  },
+  
+  "matchStatistics": "Match Statistics",
+  "@matchStatistics": {
+    "description": "Title for match statistics"
+  },
+  
+  "viewStatistics": "View Statistics",
+  "@viewStatistics": {
+    "description": "Button text to view statistics"
+  },
+  
+  "backToMatches": "Back to Matches",
+  "@backToMatches": {
+    "description": "Button text to go back to matches list"
+  },
+  
+  "totalMatches": "Total Matches",
+  "@totalMatches": {
+    "description": "Label for total matches count"
+  },
+  
+  "acceptedMatches": "Accepted Matches",
+  "@acceptedMatches": {
+    "description": "Label for accepted matches count"
+  },
+  
+  "pendingMatches": "Pending Matches",
+  "@pendingMatches": {
+    "description": "Label for pending matches count"
+  },
+  
+  "rejectedMatches": "Rejected Matches",
+  "@rejectedMatches": {
+    "description": "Label for rejected matches count"
+  },
+  
+  "acceptanceRate": "Acceptance Rate",
+  "@acceptanceRate": {
+    "description": "Label for acceptance rate"
+  },
+  
+  "matchDetails": "Match Details",
+  "@matchDetails": {
+    "description": "Label for match details section"
+  },
+  
+  "matchingFactors": "Matching Factors",
+  "@matchingFactors": {
+    "description": "Label for matching factors"
+  },
+  
+  "exactMatch": "Exact Match",
+  "@exactMatch": {
+    "description": "Text for exact match"
+  },
+  
+  "relatedMatch": "Related Match",
+  "@relatedMatch": {
+    "description": "Text for related match"
+  },
+  
+  "compatibleMatch": "Compatible Match",
+  "@compatibleMatch": {
+    "description": "Text for compatible match"
+  },
+  
+  "nearbyMatch": "Nearby Match",
+  "@nearbyMatch": {
+    "description": "Text for nearby match"
+  },
+  
+  "categoryMatch": "Category Match",
+  "@categoryMatch": {
+    "description": "Text for category match"
+  },
+  
+  "urgencyMatch": "Urgency Match",
+  "@urgencyMatch": {
+    "description": "Text for urgency match"
+  },
+  
+  "locationMatch": "Location Match",
+  "@locationMatch": {
+    "description": "Text for location match"
+  },
+  
+  "quantityMatch": "Quantity Match",
+  "@quantityMatch": {
+    "description": "Text for quantity match"
+  },
+  
+  "descriptionMatch": "Description Match",
+  "@descriptionMatch": {
+    "description": "Text for description match"
+  },
+  
+  "combinedMatch": "Combined Match",
+  "@combinedMatch": {
+    "description": "Text for combined match"
+  },
+  
+  "perfectMatch": "Perfect Match",
+  "@perfectMatch": {
+    "description": "Text for perfect match score"
+  },
+  
+  "excellentMatch": "Excellent Match",
+  "@excellentMatch": {
+    "description": "Text for excellent match score"
+  },
+  
+  "veryGoodMatch": "Very Good Match",
+  "@veryGoodMatch": {
+    "description": "Text for very good match score"
+  },
+  
+  "goodMatch": "Good Match",
+  "@goodMatch": {
+    "description": "Text for good match score"
+  },
+  
+  "fairMatch": "Fair Match",
+  "@fairMatch": {
+    "description": "Text for fair match score"
+  },
+  
+  "poorMatch": "Poor Match",
+  "@poorMatch": {
+    "description": "Text for poor match score"
+  },
+  
+  "acceptMatch": "Accept Match",
+  "@acceptMatch": {
+    "description": "Button text to accept a match"
+  },
+  
+  "rejectMatch": "Reject Match",
+  "@rejectMatch": {
+    "description": "Button text to reject a match"
+  },
+  
+  "acceptMatchConfirmation": "Are you sure you want to accept this match?",
+  "@acceptMatchConfirmation": {
+    "description": "Confirmation message for accepting a match"
+  },
+  
+  "rejectMatchConfirmation": "Are you sure you want to reject this match?",
+  "@rejectMatchConfirmation": {
+    "description": "Confirmation message for rejecting a match"
+  },
+  
+  "notesOptional": "Notes (Optional)",
+  "@notesOptional": {
+    "description": "Label for optional notes field"
+  },
+  
+  "addNotes": "Add any additional notes...",
+  "@addNotes": {
+    "description": "Placeholder for notes field"
+  },
+  
+  "reasonOptional": "Reason (Optional)",
+  "@reasonOptional": {
+    "description": "Label for optional reason field"
+  },
+  
+  "addReason": "Add reason for rejection...",
+  "@addReason": {
+    "description": "Placeholder for reason field"
+  },
+  
+  "matchAccepted": "Match Accepted",
+  "@matchAccepted": {
+    "description": "Message when match is accepted"
+  },
+  
+  "matchRejected": "Match Rejected",
+  "@matchRejected": {
+    "description": "Message when match is rejected"
+  },
+  
+  "total": "Total",
+  "@total": {
+    "description": "Label for total count"
+  },
+  
+  "accepted": "Accepted",
+  "@accepted": {
+    "description": "Label for accepted count"
+  },
+  
+  "pending": "Pending",
+  "@pending": {
+    "description": "Label for pending count"
+  },
+  
+  "rejected": "Rejected",
+  "@rejected": {
+    "description": "Label for rejected count"
+  },
+  
+  "category": "Category",
+  "@category": {
+    "description": "Label for category field"
+  },
+  
+  "urgency": "Urgency",
+  "@urgency": {
+    "description": "Label for urgency field"
+  },
+  
+  "location": "Location",
+  "@location": {
+    "description": "Label for location field"
+  },
+  
+  "quantity": "Quantity",
+  "@quantity": {
+    "description": "Label for quantity field"
+  },
+
+  "somethingWentWrong": "Something went wrong",
+  "@somethingWentWrong": {
+    "description": "Generic error message"
+  },
+
+  "tryAgain": "Try Again",
+  "@tryAgain": {
+    "description": "Button text to try again"
+  },
+
+  "completeDonation": "Complete Donation",
+  "@completeDonation": {
+    "description": "Complete donation button text"
+  },
+
+  "donationDetails": "Donation Details",
+  "@donationDetails": {
+    "description": "Donation details section title"
+  },
+
+  "completionDetails": "Completion Details",
+  "@completionDetails": {
+    "description": "Completion details section title"
+  },
+
+  "trackingNumber": "Tracking Number",
+  "@trackingNumber": {
+    "description": "Tracking number field label"
+  },
+
+  "enterTrackingNumber": "Enter tracking number",
+  "@enterTrackingNumber": {
+    "description": "Tracking number field hint"
+  },
+
+  "pleaseEnterTrackingNumber": "Please enter tracking number",
+  "@pleaseEnterTrackingNumber": {
+    "description": "Tracking number validation message"
+  },
+
+  "completionNotes": "Completion Notes",
+  "@completionNotes": {
+    "description": "Completion notes field label"
+  },
+
+  "enterCompletionNotes": "Enter completion notes",
+  "@enterCompletionNotes": {
+    "description": "Completion notes field hint"
+  },
+
+  "deliveryPhotos": "Delivery Photos",
+  "@deliveryPhotos": {
+    "description": "Delivery photos section title"
+  },
+
+  "addDeliveryPhotos": "Add delivery photos",
+  "@addDeliveryPhotos": {
+    "description": "Add delivery photos text"
+  },
+
+  "completedDonations": "Completed Donations",
+  "@completedDonations": {
+    "description": "Completed donations screen title"
+  },
+
+  "noCompletedDonations": "No Completed Donations",
+  "@noCompletedDonations": {
+    "description": "No completed donations message"
+  },
+
+  "noCompletedDonationsDescription": "You haven't received any completed donations yet. When donors complete their donations, they will appear here.",
+  "@noCompletedDonationsDescription": {
+    "description": "No completed donations description"
+  },
+
+  "completedOn": "Completed on {date}",
+  "@completedOn": {
+    "description": "Completed on date text",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "15/01/2024"
+      }
+    }
+  },
+
+  "completed": "Completed",
+  "@completed": {
+    "description": "Completed status"
+  },
+
+  "donationStats": "Donation Statistics",
+  "@donationStats": {
+    "description": "Donation statistics title"
+  },
+
+  "requestStats": "Request Statistics",
+  "@requestStats": {
+    "description": "Request statistics title"
+  },
+
+  "completionRate": "Completion Rate",
+  "@completionRate": {
+    "description": "Completion rate label"
+  },
+
+  "inTransit": "In Transit",
+  "@inTransit": {
+    "description": "In Transit status"
+  },
+
+  "approved": "Approved",
+  "@approved": {
+    "description": "Approved status"
+  },
+
+  "itemName": "Item Name",
+  "@itemName": {
+    "description": "Item name field label"
+  },
+
+  "deliveryMethod": "Delivery Method",
+  "@deliveryMethod": {
+    "description": "Delivery method field label"
+  },
+
+  "recipient": "Recipient",
+  "@recipient": {
+    "description": "Recipient field label"
+  },
+
+  "notes": "Notes",
+  "@notes": {
+    "description": "Notes field label"
+  },
+
+  "requestProgress": "Request Progress",
+  "@requestProgress": {
+    "description": "Request progress section title"
+  },
+
+  "received": "Received",
+  "@received": {
+    "description": "Received label"
+  },
+
+  "requestFullyFulfilled": "Request is fully fulfilled!",
+  "@requestFullyFulfilled": {
+    "description": "Request fully fulfilled message"
+  },
+
+  "statusUpdated": "Status Updated",
+  "@statusUpdated": {
+    "description": "Status updated section title"
+  },
+
+  "requestId": "Request ID",
+  "@requestId": {
+    "description": "Request ID label"
+  },
+
+  "newStatus": "New Status",
+  "@newStatus": {
+    "description": "New status label"
+  },
+
+  "receivedQuantity": "Received Quantity",
+  "@receivedQuantity": {
+    "description": "Received quantity label"
+  },
+
+  "loadingRequestStatus": "Loading request status...",
+  "@loadingRequestStatus": {
+    "description": "Loading request status message"
+  },
+
+  "realTimeTest": "Real-Time Test",
+  "@realTimeTest": {
+    "description": "Real-time test screen title"
+  },
+
+  "call": "Call",
+  "@call": {
+    "description": "Call button text"
+  },
+
+  "message": "Message",
+  "@message": {
+    "description": "Message button text"
+  },
+
+  "contactInfo": "Contact Information",
+  "@contactInfo": {
+    "description": "Contact information section title"
+  },
+
+  "contactNumber": "Contact Number",
+  "@contactNumber": {
+    "description": "Contact number field label"
+  },
+
+  "enterContactNumber": "Enter contact number",
+  "@enterContactNumber": {
+    "description": "Contact number field hint"
+  },
+
+  "pleaseEnterContactNumber": "Please enter contact number",
+  "@pleaseEnterContactNumber": {
+    "description": "Contact number validation message"
+  },
+
+  "pleaseEnterValidContactNumber": "Please enter a valid contact number",
+  "@pleaseEnterValidContactNumber": {
+    "description": "Valid contact number validation message"
+  },
+
+  "selectCourierService": "Select Courier Service",
+  "@selectCourierService": {
+    "description": "Courier service selection dialog title"
+  },
+
+  "chooseCourierServiceMessage": "Choose a courier service to handle the delivery of your donation:",
+  "@chooseCourierServiceMessage": {
+    "description": "Courier service selection message"
+  },
+
+  "pickmeDescription": "Fast and reliable delivery service",
+  "@pickmeDescription": {
+    "description": "PickMe service description"
+  },
+
+  "uberEatsDescription": "Uber's delivery platform",
+  "@uberEatsDescription": {
+    "description": "Uber Eats service description"
+  },
+
+  "foodpandaDescription": "Food and goods delivery service",
+  "@foodpandaDescription": {
+    "description": "Foodpanda service description"
+  },
+
+  "courierServiceOpened": "Courier service opened successfully",
+  "@courierServiceOpened": {
+    "description": "Success message when courier service is opened"
+  },
+
+  "courierServiceError": "Could not open courier service",
+  "@courierServiceError": {
+    "description": "Error message when courier service fails to open"
+  },
+
+  "skip": "Skip",
+  "@skip": {
+    "description": "Skip button text"
+  },
+
+  "live": "Live",
+  "@live": {
+    "description": "Live status indicator"
+  },
+
+  "offline": "Offline",
+  "@offline": {
+    "description": "Offline status indicator"
+  },
+
+  "error": "Error",
+  "@error": {
+    "description": "Error status indicator"
+  },
+
+  "realTimeUpdatesActive": "Real-time Updates Active",
+  "@realTimeUpdatesActive": {
+    "description": "Real-time updates active status"
+  },
+
+  "realTimeUpdatesInactive": "Real-time Updates Inactive",
+  "@realTimeUpdatesInactive": {
+    "description": "Real-time updates inactive status"
+  },
+
+  "realTimeUpdatesError": "Real-time Updates Error",
+  "@realTimeUpdatesError": {
+    "description": "Real-time updates error status"
+  },
+
+  "realTimeUpdatesDescription": "Your data is being updated in real-time",
+  "@realTimeUpdatesDescription": {
+    "description": "Real-time updates description"
+  },
+
+  "realTimeUpdatesInactiveDescription": "Real-time updates are not active",
+  "@realTimeUpdatesInactiveDescription": {
+    "description": "Real-time updates inactive description"
+  },
+
+  "requestStatusUpdated": "Request status updated",
+  "@requestStatusUpdated": {
+    "description": "Request status updated notification"
+  },
+
+  "newDonationReceived": "New donation received",
+  "@newDonationReceived": {
+    "description": "New donation received notification"
+  },
+
+  "donationCompleted": "Donation completed",
+  "@donationCompleted": {
+    "description": "Donation completed notification"
+  },
+
+  "realTimeUpdateNotification": "Real-time Update",
+  "@realTimeUpdateNotification": {
+    "description": "Real-time update notification title"
+  },
+
+  "yourImpact": "Your Impact",
+  "@yourImpact": {
+    "description": "Your impact section title"
+  },
+
+  "totalDonations": "Total Donations",
+  "@totalDonations": {
+    "description": "Total donations count label"
+  },
+
+  "completedDonations": "Completed",
+  "@completedDonations": {
+    "description": "Completed donations count label"
+  },
+
+  "schoolsHelped": "Schools Helped",
+  "@schoolsHelped": {
+    "description": "Schools helped count label"
+  },
+
+  "itemsDonated": "Items Donated",
+  "@itemsDonated": {
+    "description": "Items donated count label"
+  },
+
+  "recentActivity": "Recent Activity",
+  "@recentActivity": {
+    "description": "Recent activity section title"
+  },
+
+  "donationApprovals": "Donation Approvals",
+  "@donationApprovals": {
+    "description": "Title for donation approvals screen"
+  },
+
+  "pendingApproval": "Pending Approval",
+  "@pendingApproval": {
+    "description": "Tab title for pending approval donations"
+  },
+
+  "pendingAcceptance": "Pending Acceptance",
+  "@pendingAcceptance": {
+    "description": "Tab title for pending acceptance donations"
+  },
+
+  "noPendingApprovals": "No pending approvals",
+  "@noPendingApprovals": {
+    "description": "Message when there are no pending approvals"
+  },
+
+  "noPendingAcceptance": "No pending acceptance",
+  "@noPendingAcceptance": {
+    "description": "Message when there are no pending acceptance"
+  },
+
+  "noCompletedDonations": "No completed donations",
+  "@noCompletedDonations": {
+    "description": "Message when there are no completed donations"
+  },
+
+  "termsAndConditions": "Terms and Conditions",
+  "@termsAndConditions": {
+    "description": "Terms and conditions title"
+  },
+
+  "termsAndConditionsDescription": "Read our terms and conditions",
+  "@termsAndConditionsDescription": {
+    "description": "Terms and conditions description"
+  },
+
+  "termsAndConditionsTitle": "Terms and Conditions",
+  "@termsAndConditionsTitle": {
+    "description": "Terms and conditions page title"
+  },
+
+  "lastUpdated": "Last Updated: {date}",
+  "@lastUpdated": {
+    "description": "Last updated date",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "January 15, 2024"
+      }
+    }
+  },
+
+  "acceptanceOfTerms": "1. Acceptance of Terms",
+  "@acceptanceOfTerms": {
+    "description": "Acceptance of terms section title"
+  },
+
+  "acceptanceOfTermsContent": "By accessing and using DonorDesk, you accept and agree to be bound by the terms and provision of this agreement. If you do not agree to abide by the above, please do not use this service.",
+  "@acceptanceOfTermsContent": {
+    "description": "Acceptance of terms content"
+  },
+
+  "useOfService": "2. Use of Service",
+  "@useOfService": {
+    "description": "Use of service section title"
+  },
+
+  "useOfServiceContent": "DonorDesk is designed to connect donors with educational institutions in need. Users may:\n• Create donation requests for educational materials\n• Browse and fulfill donation requests\n• Track donation progress\n• Participate in volunteer activities\n\nAll requests must include a valid approval form signed by the Zonal Education Office or relevant authority.",
+  "@useOfServiceContent": {
+    "description": "Use of service content"
+  },
+
+  "userResponsibilities": "3. User Responsibilities",
+  "@userResponsibilities": {
+    "description": "User responsibilities section title"
+  },
+
+  "userResponsibilitiesContent": "Users are responsible for:\n• Providing accurate and truthful information\n• Ensuring all donation requests are legitimate and properly authorized\n• Maintaining the security of their account\n• Complying with all applicable laws and regulations\n• Respecting the privacy and dignity of other users",
+  "@userResponsibilitiesContent": {
+    "description": "User responsibilities content"
+  },
+
+  "prohibitedActivities": "4. Prohibited Activities",
+  "@prohibitedActivities": {
+    "description": "Prohibited activities section title"
+  },
+
+  "prohibitedActivitiesContent": "The following activities are prohibited:\n• Creating false or misleading donation requests\n• Using the service for commercial purposes without authorization\n• Harassing or abusing other users\n• Violating any applicable laws or regulations\n• Attempting to gain unauthorized access to the system",
+  "@prohibitedActivitiesContent": {
+    "description": "Prohibited activities content"
+  },
+
+  "privacyPolicy": "5. Privacy Policy",
+  "@privacyPolicy": {
+    "description": "Privacy policy section title"
+  },
+
+  "privacyPolicyContent": "Your privacy is important to us. We collect and use your information in accordance with our Privacy Policy. By using our service, you consent to the collection and use of information as described in our Privacy Policy.",
+  "@privacyPolicyContent": {
+    "description": "Privacy policy content"
+  },
+
+  "disclaimer": "6. Disclaimer",
+  "@disclaimer": {
+    "description": "Disclaimer section title"
+  },
+
+  "disclaimerContent": "DonorDesk provides a platform for connecting donors and recipients. We do not guarantee the quality, safety, or legality of donations or the accuracy of user-provided information. Users participate at their own risk.",
+  "@disclaimerContent": {
+    "description": "Disclaimer content"
+  },
+
+  "limitationOfLiability": "7. Limitation of Liability",
+  "@limitationOfLiability": {
+    "description": "Limitation of liability section title"
+  },
+
+  "limitationOfLiabilityContent": "DonorDesk shall not be liable for any direct, indirect, incidental, special, or consequential damages resulting from the use or inability to use the service, even if we have been advised of the possibility of such damages.",
+  "@limitationOfLiabilityContent": {
+    "description": "Limitation of liability content"
+  },
+
+  "termination": "8. Termination",
+  "@termination": {
+    "description": "Termination section title"
+  },
+
+  "terminationContent": "We reserve the right to terminate or suspend your account at any time, with or without notice, for any reason, including violation of these terms and conditions.",
+  "@terminationContent": {
+    "description": "Termination content"
+  },
+
+  "changesToTerms": "9. Changes to Terms",
+  "@changesToTerms": {
+    "description": "Changes to terms section title"
+  },
+
+  "changesToTermsContent": "We reserve the right to modify these terms and conditions at any time. Users will be notified of significant changes, and continued use of the service constitutes acceptance of the modified terms.",
+  "@changesToTermsContent": {
+    "description": "Changes to terms content"
+  },
+
+  "contactInformation": "10. Contact Information",
+  "@contactInformation": {
+    "description": "Contact information section title"
+  },
+
+  "contactInformationContent": "If you have any questions about these Terms and Conditions, please contact us at:\n\nEmail: support@donordesk.lk\nPhone: +94 11 234 5678\nAddress: 123 Education Street, Colombo 07, Sri Lanka",
+  "@contactInformationContent": {
+    "description": "Contact information content"
+  },
+
+  "governingLaw": "11. Governing Law",
+  "@governingLaw": {
+    "description": "Governing law section title"
+  },
+
+  "governingLawContent": "These terms and conditions are governed by and construed in accordance with the laws of Sri Lanka. Any disputes arising from these terms shall be subject to the exclusive jurisdiction of the courts of Sri Lanka.",
+  "@governingLawContent": {
+    "description": "Governing law content"
+  }
+}

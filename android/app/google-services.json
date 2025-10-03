@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "276324880825",
+    "project_id": "donordeskapp",
+    "storage_bucket": "donordeskapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:276324880825:android:019c012f49268be755e668",
+        "android_client_info": {
+          "package_name": "com.example.donor_desk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJBVvr971F5EiRAd3kNkc5xGhRhZz_SUc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
